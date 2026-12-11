@@ -3,6 +3,9 @@
 // @namespace    yt-ab-repeat-tm
 // @version      1.2.2
 // @description  A-B repeat on YouTube with an overlay where you can type A/B times.
+// @author       MiloszBoghe
+// @homepageURL  https://github.com/MiloszBoghe/tampermonkey-scripts
+// @supportURL   https://github.com/MiloszBoghe/tampermonkey-scripts/issues
 // @match        https://www.youtube.com/*
 // @match        https://music.youtube.com/*
 // @run-at       document-idle

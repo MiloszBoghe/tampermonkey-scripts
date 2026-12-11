@@ -3,6 +3,9 @@
 // @namespace    local.reddit.keep-playing
 // @version      1.3.0
 // @description  Prevent Reddit videos from pausing when switching tabs or scrolling to comments.
+// @author       MiloszBoghe
+// @homepageURL  https://github.com/MiloszBoghe/tampermonkey-scripts
+// @supportURL   https://github.com/MiloszBoghe/tampermonkey-scripts/issues
 // @match        https://reddit.com/*
 // @match        https://*.reddit.com/*
 // @run-at       document-start

@@ -3,6 +3,9 @@
 // @namespace    youtube-notification-hide
 // @version      1.1
 // @description  Adds a one-click hide button to YouTube notifications
+// @author       MiloszBoghe
+// @homepageURL  https://github.com/MiloszBoghe/tampermonkey-scripts
+// @supportURL   https://github.com/MiloszBoghe/tampermonkey-scripts/issues
 // @match        https://www.youtube.com/*
 // @run-at       document-idle
 // @grant        none
