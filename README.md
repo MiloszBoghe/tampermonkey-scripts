@@ -8,16 +8,28 @@ All scripts are completely free to use.
 
 ### Reddit
 
-| Script | Description | Link |
+| Script | Description & Usage | Link |
 | --- | --- | --- |
-| Keep Videos Playing | Prevents videos from automatically pausing when switching tabs, switching windows or scrolling down to the comments. | [View script](./Reddit/keep-videos-playing.user.js) |
+| Keep Videos Playing | Prevents videos from automatically pausing when switching tabs, switching windows or scrolling down to the comments. Works automatically after installation; no configuration required. | [View script](./Reddit/keep-videos-playing.user.js) |
 
 ### YouTube
 
-| Script | Description | Link |
+| Script | Description & Usage | Link |
 | --- | --- | --- |
-| One Click Hide Notifications | Adds a button to hide notifications with a single click, without opening the three-dot menu. | [View script](./Youtube/NotificationHideButton.user.js) |
-| A-B Repeat | Repeat a specific section of a video or song using customizable start and end times, keyboard shortcuts and an interactive overlay. Supports YouTube and YouTube Music. | [View script](./Youtube/AB-Repeat.user.js) |
+| One Click Hide Notifications | Adds an **×** button to individual notifications in YouTube's notification menu (bell icon). Clicking it performs YouTube's built-in "Hide this notification" action without having to open the three-dot menu. Supports English and Dutch. | [View script](./Youtube/NotificationHideButton.user.js) |
+| A-B Repeat | Repeats a specific section of a video or song between two timestamps. Press **Shift + L** to open or close the settings panel, where you can manually enter timestamps, set loop points and toggle looping. Supports YouTube and YouTube Music. Settings are remembered per video. | [View script](./Youtube/AB-Repeat.user.js) |
+
+#### A-B Repeat — Keyboard Shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `Shift + L` | Show or hide the settings panel |
+| `A` | Set the start of the loop to the current playback time |
+| `B` | Set the end of the loop to the current playback time |
+| `L` | Enable or disable looping |
+| `R` | Reset both loop points and disable looping |
+
+Timestamps can also be entered manually in the settings panel, using formats such as `90`, `1:30` or `1:30.5`.
 
 ## Installation
 
