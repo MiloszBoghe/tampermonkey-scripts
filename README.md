@@ -10,14 +10,14 @@ All scripts are completely free to use.
 
 | Script | Description | Link |
 | --- | --- | --- |
-| Keep Videos Playing | Prevents videos from automatically pausing when switching tabs, switching windows or scrolling down to the comments. | [View script](./reddit/keep-playing.user.js) |
+| Keep Videos Playing | Prevents videos from automatically pausing when switching tabs, switching windows or scrolling down to the comments. | [View script](./Reddit/keep-playing.user.js) |
 
 ### YouTube
 
 | Script | Description | Link |
 | --- | --- | --- |
-| One Click Hide Notifications | Adds a button to hide notifications with a single click, without opening the three-dot menu. | [View script](./youtube/NotificationHideButton.user.js) |
-| A-B Repeat | Repeat a specific section of a video or song using customizable start and end times, keyboard shortcuts and an interactive overlay. Supports YouTube and YouTube Music. | [View script](./youtube/AB-Repeat.user.js) |
+| One Click Hide Notifications | Adds a button to hide notifications with a single click, without opening the three-dot menu. | [View script](./Youtube/NotificationHideButton.user.js) |
+| A-B Repeat | Repeat a specific section of a video or song using customizable start and end times, keyboard shortcuts and an interactive overlay. Supports YouTube and YouTube Music. | [View script](./Youtube/AB-Repeat.user.js) |
 
 ## Installation
 
