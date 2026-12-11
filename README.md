@@ -40,7 +40,11 @@ Timestamps can also be entered manually in the settings panel, using formats suc
 
 ## Support
 
-All scripts are free. If you find them useful, consider supporting me with a small donation!
+All scripts are completely free to use.
+
+If you find them useful, consider supporting me with a small donation!
+
+[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/miloszboghe)
 
 ## Feedback
 
