@@ -10,7 +10,7 @@ All scripts are completely free to use.
 
 | Script | Description | Link |
 | --- | --- | --- |
-| Keep Videos Playing | Prevents videos from automatically pausing when switching tabs, switching windows or scrolling down to the comments. | [View script](./Reddit/keep-playing.user.js) |
+| Keep Videos Playing | Prevents videos from automatically pausing when switching tabs, switching windows or scrolling down to the comments. | [View script](./Reddit/keep-videos-playing.user.js) |
 
 ### YouTube
 
